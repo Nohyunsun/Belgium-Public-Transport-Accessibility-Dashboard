@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Public source archives are kept locally, not in Git.
+data/raw/
+
+# Reproducible derived datasets are kept locally, not in Git.
+data/processed/

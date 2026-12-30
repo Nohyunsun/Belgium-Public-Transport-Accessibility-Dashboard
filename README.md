@@ -39,4 +39,14 @@ Population coverage is an estimate, not a measure of actual door-to-door access.
 
 ## Project status
 
-This repository describes the project scope and planned methodology. Data collection and preprocessing are the next step; analysis and dashboard implementation are not yet included.
+All six requested archives are locally available and validation is complete. The population table total (11,825,551) matches Statbel's official national population cross-check for 1 January 2025. All 20,781 boundary sectors match population sector codes; 402 additional population records (7,654 in `TOTAL`) are described by Statbel as not localisable in a sector. They are retained separately and excluded from spatial analysis because they have no corresponding boundary. Four invalid boundary geometries were repaired in a separate analysis-ready GeoPackage; the original geometries remain in the unrepaired layer. Accessibility analysis and dashboard implementation have not started.
+
+## Data ingestion
+
+Install the Python dependencies with `pip install -r requirements.txt`, then run:
+
+```shell
+python scripts/ingest_data.py --accept-gtfs-terms
+```
+
+The GTFS flag confirms that the operator feeds' catalog terms have been reviewed. The script stores source archives under `data/raw/` (ignored by Git), writes a source manifest and validation report under `data/`, and saves original and repaired sector layers plus projected stop geometries in `data/processed/`. To validate already downloaded files without making network requests, use `--validate-only`. See [data/README.md](data/README.md) for source provenance and license notes.
