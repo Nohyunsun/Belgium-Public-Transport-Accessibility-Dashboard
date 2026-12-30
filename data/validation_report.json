@@ -1,0 +1,1493 @@
+{
+  "generated_at_utc": "2026-12-30T09:07:34+00:00",
+  "status": "complete",
+  "accessibility_analysis_started": false,
+  "target_crs": "EPSG:31370",
+  "population": {
+    "rows": 21183,
+    "columns": [
+      "CD_REFNIS",
+      "CD_SECTOR",
+      "TOTAL",
+      "DT_STRT_SECTOR",
+      "DT_STOP_SECTOR",
+      "OPPERVLAKKTE IN HM²",
+      "TX_DESCR_SECTOR_NL",
+      "TX_DESCR_SECTOR_FR",
+      "TX_DESCR_NL",
+      "TX_DESCR_FR"
+    ],
+    "missing_values_by_column": {
+      "CD_REFNIS": 0,
+      "CD_SECTOR": 0,
+      "TOTAL": 0,
+      "DT_STRT_SECTOR": 0,
+      "DT_STOP_SECTOR": 0,
+      "OPPERVLAKKTE IN HM²": 0,
+      "TX_DESCR_SECTOR_NL": 0,
+      "TX_DESCR_SECTOR_FR": 0,
+      "TX_DESCR_NL": 0,
+      "TX_DESCR_FR": 0
+    },
+    "duplicate_full_rows": 0,
+    "member": "OPENDATA_SECTOREN_2025_NEW.txt",
+    "encoding": "cp1252",
+    "delimiter": "'|'",
+    "official_national_total_cross_check": {
+      "source_url": "https://statbel.fgov.be/en/news/01-january-2025-belgium-had-11825551-inhabitants-0",
+      "published_date": "2025-06-11",
+      "reference_date": "2025-01-01",
+      "reported_legal_inhabitants": 11825551,
+      "table_field": "TOTAL",
+      "table_total": 11825551,
+      "difference": 0,
+      "matches": true
+    }
+  },
+  "sectors": {
+    "rows": 20781,
+    "columns": [
+      "objectid",
+      "cd_sector",
+      "tx_sector_descr_nl",
+      "tx_sector_descr_fr",
+      "tx_sector_descr_de",
+      "cd_sub_munty",
+      "tx_sub_munty_nl",
+      "tx_sub_munty_fr",
+      "tx_munty_dstr",
+      "cd_munty_refnis",
+      "tx_munty_descr_nl",
+      "tx_munty_descr_fr",
+      "tx_munty_descr_de",
+      "cd_dstr_refnis",
+      "tx_adm_dstr_descr_nl",
+      "tx_adm_dstr_descr_fr",
+      "tx_adm_dstr_descr_de",
+      "cd_prov_refnis",
+      "tx_prov_descr_nl",
+      "tx_prov_descr_fr",
+      "tx_prov_descr_de",
+      "cd_rgn_refnis",
+      "tx_rgn_descr_nl",
+      "tx_rgn_descr_fr",
+      "tx_rgn_descr_de",
+      "cd_country",
+      "cd_nuts_lvl1",
+      "cd_nuts_lvl2",
+      "cd_nuts_lvl3",
+      "ms_area_ha",
+      "ms_perimeter_m",
+      "dt_situation"
+    ],
+    "missing_values_by_column": {
+      "objectid": 0,
+      "cd_sector": 0,
+      "tx_sector_descr_nl": 0,
+      "tx_sector_descr_fr": 0,
+      "tx_sector_descr_de": 0,
+      "cd_sub_munty": 0,
+      "tx_sub_munty_nl": 0,
+      "tx_sub_munty_fr": 0,
+      "tx_munty_dstr": 20468,
+      "cd_munty_refnis": 0,
+      "tx_munty_descr_nl": 0,
+      "tx_munty_descr_fr": 0,
+      "tx_munty_descr_de": 0,
+      "cd_dstr_refnis": 0,
+      "tx_adm_dstr_descr_nl": 0,
+      "tx_adm_dstr_descr_fr": 0,
+      "tx_adm_dstr_descr_de": 0,
+      "cd_prov_refnis": 749,
+      "tx_prov_descr_nl": 749,
+      "tx_prov_descr_fr": 749,
+      "tx_prov_descr_de": 749,
+      "cd_rgn_refnis": 0,
+      "tx_rgn_descr_nl": 0,
+      "tx_rgn_descr_fr": 0,
+      "tx_rgn_descr_de": 0,
+      "cd_country": 0,
+      "cd_nuts_lvl1": 0,
+      "cd_nuts_lvl2": 0,
+      "cd_nuts_lvl3": 0,
+      "ms_area_ha": 0,
+      "ms_perimeter_m": 0,
+      "dt_situation": 0
+    },
+    "duplicate_full_rows": 0,
+    "source_crs": "EPSG:31370",
+    "target_crs": "EPSG:31370",
+    "crs_assignment": null,
+    "missing_geometries": 0,
+    "invalid_geometries": 4,
+    "valid_geometries": 20777,
+    "invalid_geometry_sector_codes": [
+      "25122F29K",
+      "63067D69K",
+      "92141F09K",
+      "93056N09K"
+    ],
+    "prepared_file": "data\\processed\\statbel_sectors_2025_epsg31370.gpkg",
+    "geometry_repair": {
+      "method": "shapely.make_valid; retain Polygon/MultiPolygon parts only",
+      "repaired_feature_count": 4,
+      "invalid_geometries_after_repair": 0,
+      "valid_geometries_after_repair": 20781,
+      "area_calculation_crs": "EPSG:31370",
+      "repaired_file": "data\\processed\\statbel_sectors_2025_epsg31370_repaired.gpkg",
+      "area_changes": [
+        {
+          "sector_code": "25122F29K",
+          "source_geometry_type": "MultiPolygon",
+          "repaired_geometry_type": "Polygon",
+          "source_area_m2": 3085005.681209898,
+          "repaired_area_m2": 3085005.681209898,
+          "area_change_m2": 0.0,
+          "discarded_non_polygon_components": 0
+        },
+        {
+          "sector_code": "63067D69K",
+          "source_geometry_type": "MultiPolygon",
+          "repaired_geometry_type": "Polygon",
+          "source_area_m2": 6262704.500202085,
+          "repaired_area_m2": 6262704.500202096,
+          "area_change_m2": 1.1175870895385742e-08,
+          "discarded_non_polygon_components": 0
+        },
+        {
+          "sector_code": "92141F09K",
+          "source_geometry_type": "MultiPolygon",
+          "repaired_geometry_type": "Polygon",
+          "source_area_m2": 4097633.527086623,
+          "repaired_area_m2": 4097633.527086624,
+          "area_change_m2": 9.313225746154785e-10,
+          "discarded_non_polygon_components": 0
+        },
+        {
+          "sector_code": "93056N09K",
+          "source_geometry_type": "MultiPolygon",
+          "repaired_geometry_type": "Polygon",
+          "source_area_m2": 9148533.6150041,
+          "repaired_area_m2": 9148533.615004104,
+          "area_change_m2": 3.725290298461914e-09,
+          "discarded_non_polygon_components": 0
+        }
+      ]
+    }
+  },
+  "sector_code_join": {
+    "status": "matched",
+    "population_column": "CD_SECTOR",
+    "sector_column": "cd_sector",
+    "population_unique_codes": 21183,
+    "sector_unique_codes": 20781,
+    "matched_unique_codes": 20781,
+    "population_duplicate_sector_code_rows": 0,
+    "sector_duplicate_sector_code_rows": 0,
+    "population_match_rate": 0.9810225180569324,
+    "sector_match_rate": 1.0,
+    "unmatched_population_code_count": 402,
+    "unmatched_population_code_patterns": {
+      "five digits + ZZZZ": 402
+    },
+    "unmatched_population_code_examples": [
+      "11001ZZZZ",
+      "11002ZZZZ",
+      "11004ZZZZ",
+      "11005ZZZZ",
+      "11008ZZZZ",
+      "11009ZZZZ",
+      "11013ZZZZ",
+      "11016ZZZZ",
+      "11018ZZZZ",
+      "11021ZZZZ"
+    ],
+    "unmatched_population_descriptions": {
+      "TX_DESCR_SECTOR_NL": {
+        "Niet te lokaliseren in een sector": 402
+      },
+      "TX_DESCR_SECTOR_FR": {
+        "Non localisable dans un secteur": 402
+      }
+    },
+    "unmatched_population_validity_dates": {
+      "DT_STRT_SECTOR": {
+        "31/12/1981": 402
+      },
+      "DT_STOP_SECTOR": {
+        "31/12/9999": 402
+      }
+    },
+    "population_totals": {
+      "column": "TOTAL",
+      "basis_note": "TOTAL is the 2025 source-table field. The official linked 2020 variable sheet defines the analogous POPULATION field as number of individuals, but does not define TOTAL.",
+      "unparseable_rows": 0,
+      "total_before_join": 11825551,
+      "total_after_join": 11817897,
+      "unmatched_total": 7654
+    },
+    "non_geocodable_population_records": {
+      "row_count": 402,
+      "total": 7654,
+      "file": "data\\processed\\population_2025_non_geocodable.csv",
+      "spatial_analysis": "excluded: no corresponding statistical-sector geometry"
+    },
+    "likely_reason": "All unmatched codes use the ZZZZ suffix and their official Dutch/French descriptions say they are not localisable in a statistical sector. These are likely non-geocodable population records without a sector polygon, rather than expired or malformed sector codes. They remain in the source population table and are summarized separately, not dropped."
+  },
+  "gtfs": {
+    "delijn": {
+      "tables": {
+        "agency.txt": {
+          "rows": 1,
+          "columns": [
+            "agency_fare_url",
+            "agency_id",
+            "agency_lang",
+            "agency_name",
+            "agency_phone",
+            "agency_timezone",
+            "agency_url"
+          ],
+          "missing_values_by_column": {
+            "agency_fare_url": 1,
+            "agency_id": 0,
+            "agency_lang": 0,
+            "agency_name": 0,
+            "agency_phone": 0,
+            "agency_timezone": 0,
+            "agency_url": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "calendar.txt": {
+          "rows": 576,
+          "columns": [
+            "end_date",
+            "friday",
+            "monday",
+            "saturday",
+            "service_id",
+            "start_date",
+            "sunday",
+            "thursday",
+            "tuesday",
+            "wednesday"
+          ],
+          "missing_values_by_column": {
+            "end_date": 0,
+            "friday": 0,
+            "monday": 0,
+            "saturday": 0,
+            "service_id": 0,
+            "start_date": 0,
+            "sunday": 0,
+            "thursday": 0,
+            "tuesday": 0,
+            "wednesday": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "calendar_dates.txt": {
+          "rows": 3438,
+          "columns": [
+            "date",
+            "exception_type",
+            "service_id"
+          ],
+          "missing_values_by_column": {
+            "date": 0,
+            "exception_type": 0,
+            "service_id": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "feed_info.txt": {
+          "rows": 1,
+          "columns": [
+            "feed_id",
+            "default_lang",
+            "feed_contact_email",
+            "feed_contact_url",
+            "feed_end_date",
+            "feed_lang",
+            "feed_publisher_name",
+            "feed_publisher_url",
+            "feed_start_date",
+            "feed_version"
+          ],
+          "missing_values_by_column": {
+            "feed_id": 0,
+            "default_lang": 1,
+            "feed_contact_email": 0,
+            "feed_contact_url": 0,
+            "feed_end_date": 0,
+            "feed_lang": 0,
+            "feed_publisher_name": 0,
+            "feed_publisher_url": 0,
+            "feed_start_date": 0,
+            "feed_version": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "routes.txt": {
+          "rows": 2063,
+          "columns": [
+            "agency_id",
+            "route_color",
+            "route_desc",
+            "route_id",
+            "route_long_name",
+            "route_short_name",
+            "route_text_color",
+            "route_type",
+            "route_url"
+          ],
+          "missing_values_by_column": {
+            "agency_id": 0,
+            "route_color": 0,
+            "route_desc": 0,
+            "route_id": 0,
+            "route_long_name": 0,
+            "route_short_name": 0,
+            "route_text_color": 0,
+            "route_type": 0,
+            "route_url": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "shapes.txt": {
+          "rows": 4811009,
+          "columns": [
+            "shape_dist_traveled",
+            "shape_id",
+            "shape_pt_lat",
+            "shape_pt_lon",
+            "shape_pt_sequence"
+          ],
+          "missing_values_by_column": {
+            "shape_dist_traveled": 6854,
+            "shape_id": 0,
+            "shape_pt_lat": 0,
+            "shape_pt_lon": 0,
+            "shape_pt_sequence": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "stop_times.txt": {
+          "rows": 8464844,
+          "columns": [
+            "arrival_time",
+            "departure_time",
+            "drop_off_type",
+            "pickup_type",
+            "shape_dist_traveled",
+            "stop_headsign",
+            "stop_id",
+            "stop_sequence",
+            "trip_id"
+          ],
+          "missing_values_by_column": {
+            "arrival_time": 0,
+            "departure_time": 0,
+            "drop_off_type": 0,
+            "pickup_type": 0,
+            "shape_dist_traveled": 8464844,
+            "stop_headsign": 8464844,
+            "stop_id": 0,
+            "stop_sequence": 0,
+            "trip_id": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "stops.txt": {
+          "rows": 52385,
+          "columns": [
+            "location_type",
+            "parent_station",
+            "platform_code",
+            "stop_code",
+            "stop_desc",
+            "stop_id",
+            "stop_lat",
+            "stop_lon",
+            "stop_name",
+            "stop_url",
+            "wheelchair_boarding",
+            "zone_id"
+          ],
+          "missing_values_by_column": {
+            "location_type": 0,
+            "parent_station": 18729,
+            "platform_code": 51623,
+            "stop_code": 18729,
+            "stop_desc": 0,
+            "stop_id": 0,
+            "stop_lat": 0,
+            "stop_lon": 0,
+            "stop_name": 0,
+            "stop_url": 18729,
+            "wheelchair_boarding": 18729,
+            "zone_id": 18729
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": 0,
+          "duplicate_check_performed": true
+        },
+        "transfers.txt": {
+          "rows": 14602,
+          "columns": [
+            "from_stop_id",
+            "min_transfer_time",
+            "to_stop_id",
+            "transfer_type",
+            "from_trip_id",
+            "to_trip_id"
+          ],
+          "missing_values_by_column": {
+            "from_stop_id": 0,
+            "min_transfer_time": 14602,
+            "to_stop_id": 0,
+            "transfer_type": 0,
+            "from_trip_id": 0,
+            "to_trip_id": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "trips.txt": {
+          "rows": 293024,
+          "columns": [
+            "bikes_allowed",
+            "block_id",
+            "direction_id",
+            "route_id",
+            "service_id",
+            "shape_id",
+            "trip_headsign",
+            "trip_id",
+            "trip_short_name",
+            "wheelchair_accessible"
+          ],
+          "missing_values_by_column": {
+            "bikes_allowed": 293024,
+            "block_id": 0,
+            "direction_id": 0,
+            "route_id": 0,
+            "service_id": 0,
+            "shape_id": 0,
+            "trip_headsign": 0,
+            "trip_id": 0,
+            "trip_short_name": 0,
+            "wheelchair_accessible": 293024
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        }
+      },
+      "feed_info": [
+        {
+          "feed_publisher_name": "delijn",
+          "feed_start_date": "20261229",
+          "feed_end_date": "20270228",
+          "feed_version": "20261229_20270228_003000",
+          "feed_lang": "nl",
+          "default_lang": ""
+        }
+      ],
+      "duplicate_check_scope": "Exact full-row duplicates are checked for stops.txt; stop_id duplicates are checked separately.",
+      "stops": {
+        "rows": 52385,
+        "columns": [
+          "location_type",
+          "parent_station",
+          "platform_code",
+          "stop_code",
+          "stop_desc",
+          "stop_id",
+          "stop_lat",
+          "stop_lon",
+          "stop_name",
+          "stop_url",
+          "wheelchair_boarding",
+          "zone_id"
+        ],
+        "missing_values_by_column": {
+          "location_type": 0,
+          "parent_station": 18729,
+          "platform_code": 51623,
+          "stop_code": 18729,
+          "stop_desc": 0,
+          "stop_id": 0,
+          "stop_lat": 0,
+          "stop_lon": 0,
+          "stop_name": 0,
+          "stop_url": 18729,
+          "wheelchair_boarding": 18729,
+          "zone_id": 18729
+        },
+        "duplicate_full_rows": 0,
+        "rows_with_duplicate_stop_id": 0,
+        "missing_or_invalid_coordinate_rows": 0,
+        "coordinate_source_crs": "EPSG:4326 (GTFS latitude/longitude convention)",
+        "target_crs": "EPSG:31370",
+        "usable_point_count": 52385,
+        "valid_geometries": 52385,
+        "invalid_geometries": 0,
+        "prepared_file": "data\\processed\\gtfs_stops_delijn_epsg31370.gpkg"
+      }
+    },
+    "stibmivb": {
+      "tables": {
+        "agency.txt": {
+          "rows": 1,
+          "columns": [
+            "agency_id",
+            "agency_name",
+            "agency_url",
+            "agency_timezone",
+            "agency_lang",
+            "agency_phone"
+          ],
+          "missing_values_by_column": {
+            "agency_id": 0,
+            "agency_name": 0,
+            "agency_url": 0,
+            "agency_timezone": 0,
+            "agency_lang": 0,
+            "agency_phone": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "calendar.txt": {
+          "rows": 432,
+          "columns": [
+            "service_id",
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday",
+            "start_date",
+            "end_date"
+          ],
+          "missing_values_by_column": {
+            "service_id": 0,
+            "monday": 0,
+            "tuesday": 0,
+            "wednesday": 0,
+            "thursday": 0,
+            "friday": 0,
+            "saturday": 0,
+            "sunday": 0,
+            "start_date": 0,
+            "end_date": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "calendar_dates.txt": {
+          "rows": 401,
+          "columns": [
+            "service_id",
+            "date",
+            "exception_type"
+          ],
+          "missing_values_by_column": {
+            "service_id": 0,
+            "date": 0,
+            "exception_type": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "feed_info.txt": {
+          "rows": 1,
+          "columns": [
+            "feed_publisher_name",
+            "feed_publisher_url",
+            "feed_lang",
+            "feed_start_date",
+            "feed_end_date",
+            "feed_version",
+            "feed_contact_email"
+          ],
+          "missing_values_by_column": {
+            "feed_publisher_name": 0,
+            "feed_publisher_url": 0,
+            "feed_lang": 0,
+            "feed_start_date": 0,
+            "feed_end_date": 0,
+            "feed_version": 0,
+            "feed_contact_email": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "routes.txt": {
+          "rows": 87,
+          "columns": [
+            "route_id",
+            "agency_id",
+            "route_short_name",
+            "route_long_name",
+            "route_desc",
+            "route_type",
+            "route_url",
+            "route_color",
+            "route_text_color"
+          ],
+          "missing_values_by_column": {
+            "route_id": 0,
+            "agency_id": 0,
+            "route_short_name": 0,
+            "route_long_name": 0,
+            "route_desc": 87,
+            "route_type": 0,
+            "route_url": 87,
+            "route_color": 0,
+            "route_text_color": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "shapes.txt": {
+          "rows": 238068,
+          "columns": [
+            "shape_id",
+            "shape_pt_lat",
+            "shape_pt_lon",
+            "shape_pt_sequence",
+            "shape_dist_traveled"
+          ],
+          "missing_values_by_column": {
+            "shape_id": 0,
+            "shape_pt_lat": 0,
+            "shape_pt_lon": 0,
+            "shape_pt_sequence": 0,
+            "shape_dist_traveled": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "stop_times.txt": {
+          "rows": 1978799,
+          "columns": [
+            "trip_id",
+            "arrival_time",
+            "departure_time",
+            "stop_id",
+            "stop_sequence",
+            "pickup_type",
+            "drop_off_type",
+            "timepoint"
+          ],
+          "missing_values_by_column": {
+            "trip_id": 0,
+            "arrival_time": 0,
+            "departure_time": 0,
+            "stop_id": 0,
+            "stop_sequence": 0,
+            "pickup_type": 0,
+            "drop_off_type": 0,
+            "timepoint": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "stops.txt": {
+          "rows": 2745,
+          "columns": [
+            "stop_id",
+            "stop_code",
+            "stop_name",
+            "stop_desc",
+            "stop_lat",
+            "stop_lon",
+            "zone_id",
+            "stop_url",
+            "location_type",
+            "parent_station",
+            "wheelchair_boarding"
+          ],
+          "missing_values_by_column": {
+            "stop_id": 0,
+            "stop_code": 2745,
+            "stop_name": 0,
+            "stop_desc": 2745,
+            "stop_lat": 0,
+            "stop_lon": 0,
+            "zone_id": 2745,
+            "stop_url": 2745,
+            "location_type": 0,
+            "parent_station": 2335,
+            "wheelchair_boarding": 313
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": 0,
+          "duplicate_check_performed": true
+        },
+        "translations.txt": {
+          "rows": 2712,
+          "columns": [
+            "table_name",
+            "field_name",
+            "language",
+            "translation",
+            "field_value"
+          ],
+          "missing_values_by_column": {
+            "table_name": 0,
+            "field_name": 0,
+            "language": 0,
+            "translation": 0,
+            "field_value": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "trips.txt": {
+          "rows": 91147,
+          "columns": [
+            "route_id",
+            "service_id",
+            "trip_id",
+            "trip_headsign",
+            "direction_id",
+            "block_id",
+            "shape_id",
+            "wheelchair_accessible"
+          ],
+          "missing_values_by_column": {
+            "route_id": 0,
+            "service_id": 0,
+            "trip_id": 0,
+            "trip_headsign": 0,
+            "direction_id": 0,
+            "block_id": 0,
+            "shape_id": 0,
+            "wheelchair_accessible": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        }
+      },
+      "feed_info": [
+        {
+          "feed_publisher_name": "STIB",
+          "feed_start_date": "20261221",
+          "feed_end_date": "20270117",
+          "feed_version": "2_1_20261221_163044",
+          "feed_lang": "fr"
+        }
+      ],
+      "duplicate_check_scope": "Exact full-row duplicates are checked for stops.txt; stop_id duplicates are checked separately.",
+      "stops": {
+        "rows": 2745,
+        "columns": [
+          "stop_id",
+          "stop_code",
+          "stop_name",
+          "stop_desc",
+          "stop_lat",
+          "stop_lon",
+          "zone_id",
+          "stop_url",
+          "location_type",
+          "parent_station",
+          "wheelchair_boarding"
+        ],
+        "missing_values_by_column": {
+          "stop_id": 0,
+          "stop_code": 2745,
+          "stop_name": 0,
+          "stop_desc": 2745,
+          "stop_lat": 0,
+          "stop_lon": 0,
+          "zone_id": 2745,
+          "stop_url": 2745,
+          "location_type": 0,
+          "parent_station": 2335,
+          "wheelchair_boarding": 313
+        },
+        "duplicate_full_rows": 0,
+        "rows_with_duplicate_stop_id": 0,
+        "missing_or_invalid_coordinate_rows": 0,
+        "coordinate_source_crs": "EPSG:4326 (GTFS latitude/longitude convention)",
+        "target_crs": "EPSG:31370",
+        "usable_point_count": 2745,
+        "valid_geometries": 2745,
+        "invalid_geometries": 0,
+        "prepared_file": "data\\processed\\gtfs_stops_stibmivb_epsg31370.gpkg"
+      }
+    },
+    "tec": {
+      "tables": {
+        "agency.txt": {
+          "rows": 1,
+          "columns": [
+            "agency_fare_url",
+            "agency_id",
+            "agency_lang",
+            "agency_name",
+            "agency_phone",
+            "agency_timezone",
+            "agency_url"
+          ],
+          "missing_values_by_column": {
+            "agency_fare_url": 1,
+            "agency_id": 0,
+            "agency_lang": 0,
+            "agency_name": 0,
+            "agency_phone": 1,
+            "agency_timezone": 0,
+            "agency_url": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "calendar.txt": {
+          "rows": 298,
+          "columns": [
+            "end_date",
+            "friday",
+            "monday",
+            "saturday",
+            "service_id",
+            "start_date",
+            "sunday",
+            "thursday",
+            "tuesday",
+            "wednesday"
+          ],
+          "missing_values_by_column": {
+            "end_date": 0,
+            "friday": 0,
+            "monday": 0,
+            "saturday": 0,
+            "service_id": 0,
+            "start_date": 0,
+            "sunday": 0,
+            "thursday": 0,
+            "tuesday": 0,
+            "wednesday": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "calendar_dates.txt": {
+          "rows": 971,
+          "columns": [
+            "date",
+            "exception_type",
+            "service_id"
+          ],
+          "missing_values_by_column": {
+            "date": 0,
+            "exception_type": 0,
+            "service_id": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "feed_info.txt": {
+          "rows": 1,
+          "columns": [
+            "feed_id",
+            "default_lang",
+            "feed_contact_email",
+            "feed_contact_url",
+            "feed_end_date",
+            "feed_lang",
+            "feed_publisher_name",
+            "feed_publisher_url",
+            "feed_start_date",
+            "feed_version"
+          ],
+          "missing_values_by_column": {
+            "feed_id": 0,
+            "default_lang": 1,
+            "feed_contact_email": 0,
+            "feed_contact_url": 0,
+            "feed_end_date": 0,
+            "feed_lang": 0,
+            "feed_publisher_name": 0,
+            "feed_publisher_url": 0,
+            "feed_start_date": 0,
+            "feed_version": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "routes.txt": {
+          "rows": 847,
+          "columns": [
+            "agency_id",
+            "route_color",
+            "route_desc",
+            "route_id",
+            "route_long_name",
+            "route_short_name",
+            "route_text_color",
+            "route_type",
+            "route_url"
+          ],
+          "missing_values_by_column": {
+            "agency_id": 0,
+            "route_color": 0,
+            "route_desc": 847,
+            "route_id": 0,
+            "route_long_name": 0,
+            "route_short_name": 0,
+            "route_text_color": 0,
+            "route_type": 0,
+            "route_url": 847
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "shapes.txt": {
+          "rows": 5299311,
+          "columns": [
+            "shape_dist_traveled",
+            "shape_id",
+            "shape_pt_lat",
+            "shape_pt_lon",
+            "shape_pt_sequence"
+          ],
+          "missing_values_by_column": {
+            "shape_dist_traveled": 5299311,
+            "shape_id": 0,
+            "shape_pt_lat": 0,
+            "shape_pt_lon": 0,
+            "shape_pt_sequence": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "stop_times.txt": {
+          "rows": 4979820,
+          "columns": [
+            "arrival_time",
+            "departure_time",
+            "drop_off_type",
+            "pickup_type",
+            "shape_dist_traveled",
+            "stop_headsign",
+            "stop_id",
+            "stop_sequence",
+            "trip_id"
+          ],
+          "missing_values_by_column": {
+            "arrival_time": 0,
+            "departure_time": 0,
+            "drop_off_type": 0,
+            "pickup_type": 0,
+            "shape_dist_traveled": 4979820,
+            "stop_headsign": 4979820,
+            "stop_id": 0,
+            "stop_sequence": 0,
+            "trip_id": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "stops.txt": {
+          "rows": 46531,
+          "columns": [
+            "location_type",
+            "parent_station",
+            "platform_code",
+            "stop_code",
+            "stop_desc",
+            "stop_id",
+            "stop_lat",
+            "stop_lon",
+            "stop_name",
+            "stop_url",
+            "wheelchair_boarding",
+            "zone_id"
+          ],
+          "missing_values_by_column": {
+            "location_type": 0,
+            "parent_station": 15649,
+            "platform_code": 46275,
+            "stop_code": 46531,
+            "stop_desc": 0,
+            "stop_id": 0,
+            "stop_lat": 0,
+            "stop_lon": 0,
+            "stop_name": 0,
+            "stop_url": 46531,
+            "wheelchair_boarding": 15949,
+            "zone_id": 15649
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": 0,
+          "duplicate_check_performed": true
+        },
+        "translations.txt": {
+          "rows": 47024,
+          "columns": [
+            "table_name",
+            "field_name",
+            "record_id",
+            "record_sub_id",
+            "field_value",
+            "language",
+            "translation"
+          ],
+          "missing_values_by_column": {
+            "table_name": 0,
+            "field_name": 0,
+            "record_id": 16005,
+            "record_sub_id": 47024,
+            "field_value": 31019,
+            "language": 0,
+            "translation": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "trips.txt": {
+          "rows": 159293,
+          "columns": [
+            "bikes_allowed",
+            "block_id",
+            "direction_id",
+            "route_id",
+            "service_id",
+            "shape_id",
+            "trip_headsign",
+            "trip_id",
+            "trip_short_name",
+            "wheelchair_accessible"
+          ],
+          "missing_values_by_column": {
+            "bikes_allowed": 159293,
+            "block_id": 30,
+            "direction_id": 0,
+            "route_id": 0,
+            "service_id": 0,
+            "shape_id": 0,
+            "trip_headsign": 0,
+            "trip_id": 0,
+            "trip_short_name": 0,
+            "wheelchair_accessible": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        }
+      },
+      "feed_info": [
+        {
+          "feed_publisher_name": "tec",
+          "feed_start_date": "20261227",
+          "feed_end_date": "20270305",
+          "feed_version": "20261222",
+          "feed_lang": "fr",
+          "default_lang": ""
+        }
+      ],
+      "duplicate_check_scope": "Exact full-row duplicates are checked for stops.txt; stop_id duplicates are checked separately.",
+      "stops": {
+        "rows": 46531,
+        "columns": [
+          "location_type",
+          "parent_station",
+          "platform_code",
+          "stop_code",
+          "stop_desc",
+          "stop_id",
+          "stop_lat",
+          "stop_lon",
+          "stop_name",
+          "stop_url",
+          "wheelchair_boarding",
+          "zone_id"
+        ],
+        "missing_values_by_column": {
+          "location_type": 0,
+          "parent_station": 15649,
+          "platform_code": 46275,
+          "stop_code": 46531,
+          "stop_desc": 0,
+          "stop_id": 0,
+          "stop_lat": 0,
+          "stop_lon": 0,
+          "stop_name": 0,
+          "stop_url": 46531,
+          "wheelchair_boarding": 15949,
+          "zone_id": 15649
+        },
+        "duplicate_full_rows": 0,
+        "rows_with_duplicate_stop_id": 0,
+        "missing_or_invalid_coordinate_rows": 0,
+        "coordinate_source_crs": "EPSG:4326 (GTFS latitude/longitude convention)",
+        "target_crs": "EPSG:31370",
+        "usable_point_count": 46531,
+        "valid_geometries": 46531,
+        "invalid_geometries": 0,
+        "prepared_file": "data\\processed\\gtfs_stops_tec_epsg31370.gpkg"
+      }
+    },
+    "nmbssncb": {
+      "tables": {
+        "agency.txt": {
+          "rows": 1,
+          "columns": [
+            "agency_fare_url",
+            "agency_id",
+            "agency_lang",
+            "agency_name",
+            "agency_phone",
+            "agency_timezone",
+            "agency_url"
+          ],
+          "missing_values_by_column": {
+            "agency_fare_url": 1,
+            "agency_id": 0,
+            "agency_lang": 0,
+            "agency_name": 0,
+            "agency_phone": 1,
+            "agency_timezone": 0,
+            "agency_url": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "calendar.txt": {
+          "rows": 12769,
+          "columns": [
+            "end_date",
+            "friday",
+            "monday",
+            "saturday",
+            "service_id",
+            "start_date",
+            "sunday",
+            "thursday",
+            "tuesday",
+            "wednesday"
+          ],
+          "missing_values_by_column": {
+            "end_date": 0,
+            "friday": 0,
+            "monday": 0,
+            "saturday": 0,
+            "service_id": 0,
+            "start_date": 0,
+            "sunday": 0,
+            "thursday": 0,
+            "tuesday": 0,
+            "wednesday": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "calendar_dates.txt": {
+          "rows": 1194238,
+          "columns": [
+            "date",
+            "exception_type",
+            "service_id"
+          ],
+          "missing_values_by_column": {
+            "date": 0,
+            "exception_type": 0,
+            "service_id": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "feed_info.txt": {
+          "rows": 1,
+          "columns": [
+            "feed_id",
+            "default_lang",
+            "feed_contact_email",
+            "feed_contact_url",
+            "feed_end_date",
+            "feed_lang",
+            "feed_publisher_name",
+            "feed_publisher_url",
+            "feed_start_date",
+            "feed_version"
+          ],
+          "missing_values_by_column": {
+            "feed_id": 0,
+            "default_lang": 1,
+            "feed_contact_email": 1,
+            "feed_contact_url": 0,
+            "feed_end_date": 0,
+            "feed_lang": 0,
+            "feed_publisher_name": 0,
+            "feed_publisher_url": 0,
+            "feed_start_date": 0,
+            "feed_version": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "routes.txt": {
+          "rows": 947,
+          "columns": [
+            "agency_id",
+            "route_color",
+            "route_desc",
+            "route_id",
+            "route_long_name",
+            "route_short_name",
+            "route_text_color",
+            "route_type",
+            "route_url"
+          ],
+          "missing_values_by_column": {
+            "agency_id": 0,
+            "route_color": 0,
+            "route_desc": 947,
+            "route_id": 0,
+            "route_long_name": 0,
+            "route_short_name": 0,
+            "route_text_color": 0,
+            "route_type": 0,
+            "route_url": 947
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "stop_times.txt": {
+          "rows": 572916,
+          "columns": [
+            "arrival_time",
+            "departure_time",
+            "drop_off_type",
+            "pickup_type",
+            "shape_dist_traveled",
+            "stop_headsign",
+            "stop_id",
+            "stop_sequence",
+            "trip_id"
+          ],
+          "missing_values_by_column": {
+            "arrival_time": 0,
+            "departure_time": 0,
+            "drop_off_type": 0,
+            "pickup_type": 0,
+            "shape_dist_traveled": 572916,
+            "stop_headsign": 572916,
+            "stop_id": 0,
+            "stop_sequence": 0,
+            "trip_id": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "stops.txt": {
+          "rows": 2832,
+          "columns": [
+            "location_type",
+            "parent_station",
+            "platform_code",
+            "stop_code",
+            "stop_desc",
+            "stop_id",
+            "stop_lat",
+            "stop_lon",
+            "stop_name",
+            "stop_url",
+            "wheelchair_boarding",
+            "zone_id"
+          ],
+          "missing_values_by_column": {
+            "location_type": 0,
+            "parent_station": 637,
+            "platform_code": 1274,
+            "stop_code": 2832,
+            "stop_desc": 0,
+            "stop_id": 0,
+            "stop_lat": 0,
+            "stop_lon": 0,
+            "stop_name": 0,
+            "stop_url": 2832,
+            "wheelchair_boarding": 2832,
+            "zone_id": 2832
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": 0,
+          "duplicate_check_performed": true
+        },
+        "transfers.txt": {
+          "rows": 905,
+          "columns": [
+            "from_stop_id",
+            "min_transfer_time",
+            "to_stop_id",
+            "transfer_type",
+            "from_trip_id",
+            "to_trip_id"
+          ],
+          "missing_values_by_column": {
+            "from_stop_id": 0,
+            "min_transfer_time": 0,
+            "to_stop_id": 0,
+            "transfer_type": 0,
+            "from_trip_id": 645,
+            "to_trip_id": 645
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "translations.txt": {
+          "rows": 2490,
+          "columns": [
+            "table_name",
+            "field_name",
+            "record_id",
+            "record_sub_id",
+            "field_value",
+            "language",
+            "translation"
+          ],
+          "missing_values_by_column": {
+            "table_name": 0,
+            "field_name": 0,
+            "record_id": 2490,
+            "record_sub_id": 2490,
+            "field_value": 0,
+            "language": 0,
+            "translation": 0
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        },
+        "trips.txt": {
+          "rows": 49997,
+          "columns": [
+            "bikes_allowed",
+            "block_id",
+            "direction_id",
+            "route_id",
+            "service_id",
+            "shape_id",
+            "trip_headsign",
+            "trip_id",
+            "trip_short_name",
+            "wheelchair_accessible"
+          ],
+          "missing_values_by_column": {
+            "bikes_allowed": 5261,
+            "block_id": 0,
+            "direction_id": 49997,
+            "route_id": 0,
+            "service_id": 0,
+            "shape_id": 49997,
+            "trip_headsign": 0,
+            "trip_id": 0,
+            "trip_short_name": 0,
+            "wheelchair_accessible": 49997
+          },
+          "malformed_row_width_count": 0,
+          "duplicate_full_rows": null,
+          "duplicate_check_performed": false
+        }
+      },
+      "feed_info": [
+        {
+          "feed_publisher_name": "nmbssncb",
+          "feed_start_date": "20261227",
+          "feed_end_date": "20270930",
+          "feed_version": "2026-12-29",
+          "feed_lang": "fr",
+          "default_lang": ""
+        }
+      ],
+      "duplicate_check_scope": "Exact full-row duplicates are checked for stops.txt; stop_id duplicates are checked separately.",
+      "stops": {
+        "rows": 2832,
+        "columns": [
+          "location_type",
+          "parent_station",
+          "platform_code",
+          "stop_code",
+          "stop_desc",
+          "stop_id",
+          "stop_lat",
+          "stop_lon",
+          "stop_name",
+          "stop_url",
+          "wheelchair_boarding",
+          "zone_id"
+        ],
+        "missing_values_by_column": {
+          "location_type": 0,
+          "parent_station": 637,
+          "platform_code": 1274,
+          "stop_code": 2832,
+          "stop_desc": 0,
+          "stop_id": 0,
+          "stop_lat": 0,
+          "stop_lon": 0,
+          "stop_name": 0,
+          "stop_url": 2832,
+          "wheelchair_boarding": 2832,
+          "zone_id": 2832
+        },
+        "duplicate_full_rows": 0,
+        "rows_with_duplicate_stop_id": 0,
+        "missing_or_invalid_coordinate_rows": 0,
+        "coordinate_source_crs": "EPSG:4326 (GTFS latitude/longitude convention)",
+        "target_crs": "EPSG:31370",
+        "usable_point_count": 2832,
+        "valid_geometries": 2832,
+        "invalid_geometries": 0,
+        "prepared_file": "data\\processed\\gtfs_stops_nmbssncb_epsg31370.gpkg"
+      }
+    }
+  },
+  "incomplete_sources": []
+}
